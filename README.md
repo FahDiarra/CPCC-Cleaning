@@ -1,7 +1,9 @@
 # CPCC Cleaning
 
 A responsive website for a fictional cleaning business based in Charlotte, North Carolina.
+Live Demo
 
+Visit the website: [CPCC Cleaning](https://fahdiarra.github.io/CPCC-Cleaning/)
 ## About the Project
 
 CPCC Cleaning is a fictional cleaning company website created as part of a web development course project. It provides visitors with information about the company, its cleaning services, and a convenient way to request a quote.
