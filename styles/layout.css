@@ -1,0 +1,287 @@
+
+/* =================================
+   CPCC CLEANING - PAGE LAYOUT
+   ================================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header layout */
+
+.site-header {
+    background-color: white;
+    padding: 20px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Navigation layout */
+
+.main-navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Hero layout */
+
+.hero {
+    background-color: #eaf4ee;
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Hero buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Introduction layout */
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.intro-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.intro-image,
+.intro-text {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Float layout example */
+
+.intro-image img {
+    float: left;
+    margin-right: 15px;
+}
+
+/* Clear float after the introduction */
+
+.intro-content::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Section heading */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+/* Services Grid layout */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Benefits Grid layout */
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Positioning example */
+
+.benefit-item {
+    position: relative;
+}
+
+.benefit-item::before {
+    content: "*";
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    color: #4f9278;
+}
+
+/* Footer layout */
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Responsive design - Tablets */
+
+@media screen and (max-width: 900px) {
+
+    .hero-content,
+    .intro-content {
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .service-grid,
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-button {
+        display: none;
+    }
+
+}
+
+/* Responsive design - Mobile phones */
+
+@media screen and (max-width: 600px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .main-navigation ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content,
+    .intro-content {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .service-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+
+}
+
+
+
+
+
+
+/* =================================
+   SERVICES AND ABOUT PAGE LAYOUT
+   ================================= */
+
+/* About page layout */
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image,
+.about-text {
+    flex: 1;
+}
+
+/* Contact page layout */
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+/* Responsive design for new pages */
+
+@media screen and (max-width: 900px) {
+
+    .about-content {
+        gap: 25px;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .contact-form-container {
+        padding: 20px;
+    }
+
+}
